@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+twilio_log.txt
+
+# Uploads
+backend/uploads/
+
+
+# Node.js
+node_modules/
+dist/
+
+# Local AI models and caches
+.cache/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local API testing files
+test_hf*.py
+test_twilio.py
+test_twilio_status.py
+
+# Test image
+test_hf_flux.jpg
+
+# Local test scripts and test images
+test_*.py
+test_hf_flux.jpg
